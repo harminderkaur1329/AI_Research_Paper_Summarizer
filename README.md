@@ -37,12 +37,6 @@ Built with **Python**, **Streamlit**, **PyMuPDF**, and **Google Gemini API**.
 
 ---
 
-## 📸 Application Preview
-
-> Screenshots will be added soon.
-
----
-
 ## 📁 Project Structure
 
 ```
