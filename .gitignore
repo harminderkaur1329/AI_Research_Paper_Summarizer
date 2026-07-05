@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+.env/
+
+# Secrets
+.env
+
+# Sample sPDF Files
+paper.pdf
+AI_Research_Paper_Summary.pdf
+
+# VS Code
+.vscode/
+
+# Streamlit Cache
+.streamlit/
+
+# macOS
+.DS_Store
