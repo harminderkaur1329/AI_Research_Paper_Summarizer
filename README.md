@@ -65,7 +65,7 @@ git clone https://github.com/harminderkaur1329/AI_Research_Paper_Summarizer.git
 Move into the project folder:
 
 ```bash
-cd AI-Research-Paper-Summarizer
+cd AI_Research_Paper_Summarizer
 ```
 
 Install dependencies:
